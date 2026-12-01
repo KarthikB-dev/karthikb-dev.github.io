@@ -28,6 +28,7 @@ title: "Reading List"
 
 1. The Namesake by Jhumpa Lahiri
 2. The Martian
-3. A Brave New World
-4. 1984
+3. Project Haily Mary
+4. A Brave New World
+5. 1984
 
