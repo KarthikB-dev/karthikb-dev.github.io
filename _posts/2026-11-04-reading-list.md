@@ -18,7 +18,7 @@ title: "Reading List"
 - Epic fantasy novels following noble houses
 7. I Will Teach You to Be Rich by Ramit Sethi
 - Save some money for your 401K and ROTH and spend the rest of your money as you please
-- Pay of credit card debt immediately!
+- Pay off credit card debt immediately!
 
 # Currently reading:
 
