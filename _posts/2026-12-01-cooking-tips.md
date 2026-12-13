@@ -7,5 +7,4 @@ title: "Cooking Tips and Tricks"
 
 2. If it's bitter, add sugar
 
-3. Eat sweets before fruit, i.e. less sweet before more sweet
-
+3. Eat sweets after fruit
